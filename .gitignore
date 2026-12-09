@@ -1,0 +1,5 @@
+# Archivos generados por Maven / IntelliJ (no se suben al repositorio)
+target/
+out/
+.idea/
+*.iml
